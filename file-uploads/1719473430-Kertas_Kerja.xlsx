@@ -1,0 +1,1677 @@
+    
+
+
+
+ <!-- fungsi untuk Date !-->
+<!-- fungsi untuk desimal !-->
+<!-- fungsi untuk desimal format!-->
+
+
+
+
+
+   <script type="text/javascript" src="my.js"></script>
+	<script type="text/javascript" charset="utf-8">
+	function fnHitung() {
+	var angka = bersihPemisah(bersihPemisah(bersihPemisah(bersihPemisah(document.getElementById('inputku').value)))); //input ke dalam angka tanpa titik
+	if (document.getElementById('proyeksi').value == "") {
+		document.getElementById('proyeksi').focus();
+		return false;
+                                                            }
+                            }
+                            
+
+
+		function hanyaAngka(evt) {
+		  var charCode = (evt.which) ? evt.which : event.keyCode
+		   if (charCode > 31 && (charCode < 48 || charCode > 57))
+ 
+		    return false;
+		  return true;
+		}
+	</script>
+        
+        
+
+
+
+
+<!-- CSS Untuk table bawah -->
+
+
+
+<link href="css/tableCSShitam.css" rel="stylesheet" type="text/css" /> 
+<link href="css/TableCSSCode.css" rel="stylesheet" type="text/css" /> 
+        <script type="text/javascript" src="js/jquery-1.9.1.min.js"></script>
+        <script type="text/javascript" charset="utf-8" src="js/jquery.leanModal.min.js"></script>
+        <link rel="stylesheet" type="text/css" media="all" href="css/boxmessage.css">
+
+
+<script type="text/javascript" language="JavaScript">
+    
+    
+function validasi_inputxxx() {
+    var x1 = document.forms["form1"]["id_kebijakan"].value;
+    var x2 = document.forms["form1"]["identifikasi_masalah"].value;
+    var x3 = document.forms["form3"]["id_rencana_anggaran"].value;
+    
+    if (x1 == null || x1 == "") {
+        alert("Kode Kebijakan Masih Kosong");
+        return false;
+    }
+    if (x2 == null || x2 == "") {
+        alert("Jenis Anggaran Masih Kosong");
+        return false;
+    }
+    if (x3 == null || x3 == "") {
+        alert("Kebutuhan Masih Kosong");
+        return false;
+    }
+}
+// -->
+function hapus(){
+            return confirm('Apakah Yakin Akan Dihapus?');
+                        }
+                        
+function validasi_input_tahun() {
+    var x1 = document.forms["formx"]["tahun"].value;
+  
+    
+    if (x1 == null || x1 == "") {
+        alert("tahun Masih Kosong");
+        return false;
+    }
+    
+}
+
+function startCalculate(){
+interval=setInterval("Calculate()",10);
+}
+
+function Calculate(){
+var a=document.form3.volume.value;
+var b=document.form3.rincian.value;
+document.form3.jumlah.value=(a*b);
+}
+
+function stopCalc(){
+clearInterval(interval);
+}        
+
+
+function validasi_input() {
+    var x1 = document.forms["form3"]["id_program_kerja"].value;
+  
+    
+    if (x1 == null || x1 == "") {
+        alert("Program Kerja Masih Kosongxxx");
+        return false;
+    }
+    
+}
+</script>
+
+<script type="text/javascript">
+      var xxx = jQuery.noConflict();
+        xxx(document).ready(function() {
+	xxx("#div_2").hide(); 
+        
+        
+	xxx('#div_1').change(function(){	
+            
+          var var_div1=xxx("#div_1").val();  
+	  xxx('#div_2').show();
+	  xxx('#div_2').load("dropdown/grupoperasional.jsp?var="+var_div1); 
+       
+    	return false;
+	});
+});
+ 
+</script>
+
+
+                             <br><p></p></br>
+                             <center><b><h3>Rencana Anggaran dan Kertas Kerja</h3></b></center>
+
+
+
+<div id='banner'>APPROVED by PUNDUNG PRIJATNO, 2022-11-24 : 12:39:52</div>
+        
+
+
+     
+
+    
+      
+      
+      
+  
+<p><br></p>
+   
+   
+
+    <table width="115%" border="1" class="gridtable">
+<tr>
+        <th width="38">No</th>
+        <th width="160">Rencana Anggaran</th>
+        <th width="140">Keterangan</th>
+        <th width="38">Volume</th>
+        <th width="50" style="font-size: 10px">Rincian Anggaran /Satuan Volume</th>
+        <th width="15">Jumlah </th>
+        <th width="15">Sub Mata Anggaran</th>
+        <th width="15">Mata Anggaran</th> 
+         
+   
+       
+</tr>
+
+
+ 
+   <tr>
+    <td colspan="9"><b>Melakukan pertemuan & pembahasan bersama dengan mitra bisnis sebagai program akselerasi dalam percepatan Improvement RTC pada mitra bisnis yang belum mencapai kata sepakat, meliputi : 1. Untuk PKS Askred : BPD Sumselbabel, BPD Kalbar, BPD Jatim, BPD Palu, dan BPD Bengkulu 2. Untuk PKS Non Askred : BPD Bengkulu, BPD DKI, BPD BJB</b></td>
+</tr>
+
+         <!--
+<tr>
+                 <td><b>1</b></td>
+		 <td><b>Biaya Rapat Kerja</td>
+		 <td><b>36</td>
+		 <td></td>
+                 <td><b>36.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>1</td>
+                 <td><b>Biaya Rapat Kerja</td>
+		 <td>Biaya Rapat Kerja</td>
+		 <td>36 kali</td>
+		 <td>1.000.000</td>
+                 <td>36.000.000</td>
+                 <td>BEBAN USAHA UMUM LAIN-LAIN -BEBAN RAPAT KERJA-829100000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+         <!--
+<tr>
+                 <td><b>2</b></td>
+		 <td><b>36 Kali Kunjungan Kadiv, 36 Kabag/Kasie</td>
+		 <td><b>36</td>
+		 <td></td>
+                 <td><b>514.800.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>2</td>
+                 <td><b>36 Kali Kunjungan Kadiv, 36 Kabag/Kasie</td>
+		 <td>36 Kali Kunjungan Kadiv, 36 Kabag/Kasie</td>
+		 <td>36 unit</td>
+		 <td>14.300.000</td>
+                 <td>514.800.000</td>
+                 <td>B.U. Perjaldin.DN - Lumpsum-822110000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+   <tr>
+    <td colspan="9"><b>Melakukan percepatan dalam proses penawaran kerjasama (PKS) kembali untuk bisnis-bisnis BPR dan Perusda</b></td>
+</tr>
+
+         <!--
+<tr>
+                 <td><b>1</b></td>
+		 <td><b>Penawaran kerjasama dan perpanjangan bisnis BPD dan Perusda beserta pembahasan terkait RTC</td>
+		 <td><b>20</td>
+		 <td></td>
+                 <td><b>20.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>1</td>
+                 <td><b>Penawaran kerjasama dan perpanjangan bisnis BPD dan Perusda beserta pembahasan terkait RTC</td>
+		 <td>Penawaran kerjasama dan perpanjangan bisnis BPD dan Perusda beserta pembahasan terkait RTC</td>
+		 <td>20 kali</td>
+		 <td>1.000.000</td>
+                 <td>20.000.000</td>
+                 <td>BEBAN USAHA UMUM LAIN-LAIN -BEBAN RAPAT KERJA-829100000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+   <tr>
+    <td colspan="9"><b>Melakukan Diferensiasi produk Asuransi Umum guna meningkatkan Market</b></td>
+</tr>
+
+         <!--
+<tr>
+                 <td><b>1</b></td>
+		 <td><b>Kebutuhan pengkajian Differensiasi Produk Asuransi Umum (Biaya Rapat Kerja)</td>
+		 <td><b>20</td>
+		 <td></td>
+                 <td><b>20.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>1</td>
+                 <td><b>Kebutuhan pengkajian Differensiasi Produk Asuransi Umum (Biaya Rapat Kerja)</td>
+		 <td>Kebutuhan pengkajian Differensiasi Produk Asuransi Umum (Biaya Rapat Kerja)</td>
+		 <td>20 kali</td>
+		 <td>1.000.000</td>
+                 <td>20.000.000</td>
+                 <td>BEBAN USAHA UMUM LAIN-LAIN -BEBAN RAPAT KERJA-829100000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+   <tr>
+    <td colspan="9"><b>Meningkatkan hubungan kerjasama dengan Mitra Bisnis meliputi Pemda, Perusda dan BPD serta pialang asuransi (broker) dengan mengadakan kegiatan pertemuan ataupun pembahasan terkait kerjasama</b></td>
+</tr>
+
+         <!--
+<tr>
+                 <td><b>1</b></td>
+		 <td><b>Kebutuhan Rapat Kerja TIM Tender untuk menunjang pelaksanaan Tender Kantor Operasional</td>
+		 <td><b>24</td>
+		 <td></td>
+                 <td><b>24.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>1</td>
+                 <td><b>Kebutuhan Rapat Kerja TIM Tender untuk menunjang pelaksanaan Tender Kantor Operasional</td>
+		 <td>Kebutuhan Rapat Kerja TIM Tender untuk menunjang pelaksanaan Tender Kantor Operasional</td>
+		 <td>24 kali</td>
+		 <td>1.000.000</td>
+                 <td>24.000.000</td>
+                 <td>BEBAN USAHA UMUM LAIN-LAIN -BEBAN RAPAT KERJA-829100000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+         <!--
+<tr>
+                 <td><b>2</b></td>
+		 <td><b>Kebutuhan Rapat Kerja mengkaji dan mereview kerjasama dengan pihak Broker dan Perusda</td>
+		 <td><b>12</td>
+		 <td></td>
+                 <td><b>12.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>2</td>
+                 <td><b>Kebutuhan Rapat Kerja mengkaji dan mereview kerjasama dengan pihak Broker dan Perusda</td>
+		 <td>Kebutuhan Rapat Kerja mengkaji dan mereview kerjasama dengan pihak Broker dan Perusda</td>
+		 <td>12 kali</td>
+		 <td>1.000.000</td>
+                 <td>12.000.000</td>
+                 <td>BEBAN USAHA UMUM LAIN-LAIN -BEBAN RAPAT KERJA-829100000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+   <tr>
+    <td colspan="9"><b>Melakukan evaluasi dan monitoring secara berkala terkait dengan pencapaian produksi</b></td>
+</tr>
+
+         <!--
+<tr>
+                 <td><b>1</b></td>
+		 <td><b>Kebutuhan biaya rapat kerja untuk evaluasi Triwulan I, III dan IV dilakukan secara online dengan Kantor Operasional</td>
+		 <td><b>3</td>
+		 <td></td>
+                 <td><b>3.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>1</td>
+                 <td><b>Kebutuhan biaya rapat kerja untuk evaluasi Triwulan I, III dan IV dilakukan secara online dengan Kantor Operasional</td>
+		 <td>Kebutuhan biaya rapat kerja untuk evaluasi Triwulan I, III dan IV dilakukan secara online dengan Kantor Operasional</td>
+		 <td>3 kali</td>
+		 <td>1.000.000</td>
+                 <td>3.000.000</td>
+                 <td>BEBAN USAHA UMUM LAIN-LAIN -BEBAN RAPAT KERJA-829100000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+         <!--
+<tr>
+                 <td><b>2</b></td>
+		 <td><b>Kebutuhan Biaya Rapat Kerja untuk Evaluasi Semester dengan Kepala Kantor Operasional</td>
+		 <td><b>27</td>
+		 <td></td>
+                 <td><b>162.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>2</td>
+                 <td><b>Kebutuhan Biaya Rapat Kerja untuk Evaluasi Semester dengan Kepala Kantor Operasional</td>
+		 <td>Perjalanan Dinas Peserta 27 Kantor Operasional</td>
+		 <td>27 kali</td>
+		 <td>6.000.000</td>
+                 <td>162.000.000</td>
+                 <td>B.U. Perjaldin.DN - Lumpsum-822110000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+         <!--
+<tr>
+                 <td><b>3</b></td>
+		 <td><b>Kebutuhan Biaya Rapat Kerja untuk Evaluasi Semester dengan Kepala Kantor Operasional</td>
+		 <td><b>50</td>
+		 <td></td>
+                 <td><b>50.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>3</td>
+                 <td><b>Kebutuhan Biaya Rapat Kerja untuk Evaluasi Semester dengan Kepala Kantor Operasional</td>
+		 <td>Biaya Kebutuhan Rapat (KOnsumsi dan Lain lain)</td>
+		 <td>50 kali</td>
+		 <td>1.000.000</td>
+                 <td>50.000.000</td>
+                 <td>BEBAN USAHA UMUM LAIN-LAIN -BEBAN RAPAT KERJA-829100000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+         <!--
+<tr>
+                 <td><b>4</b></td>
+		 <td><b>Kebutuhan Biaya Rapat Kerja untuk Evaluasi Semester dengan Kepala Kantor Operasional</td>
+		 <td><b>1</td>
+		 <td></td>
+                 <td><b>1.200.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>4</td>
+                 <td><b>Kebutuhan Biaya Rapat Kerja untuk Evaluasi Semester dengan Kepala Kantor Operasional</td>
+		 <td>Biaya Penghargaan Pencapaian Produksi Kantor Operasional</td>
+		 <td>1 kali</td>
+		 <td>1.200.000.000</td>
+                 <td>1.200.000.000</td>
+                 <td>BEBAN U.PEMASAR LAIN2-REPRESENTASI & PENGHARGAAN PEMASAR-819100000000</td>
+                 <td>Beban Pemasaran</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+         <!--
+<tr>
+                 <td><b>5</b></td>
+		 <td><b>Pertemuan dengan antara Divisi terkait dan Kepala Kantor Operasional</td>
+		 <td><b>1</td>
+		 <td></td>
+                 <td><b>800.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>5</td>
+                 <td><b>Pertemuan dengan antara Divisi terkait dan Kepala Kantor Operasional</td>
+		 <td>Goal Setting 2024</td>
+		 <td>1 kali</td>
+		 <td>800.000.000</td>
+                 <td>800.000.000</td>
+                 <td>BEBAN USAHA UMUM LAIN-LAIN -BEBAN RAPAT KERJA-829100000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+   <tr>
+    <td colspan="9"><b>Melakukan sosialisasi dan penawaran kepada mitra bisnis terkait dengan produk-produk non askred yang dimiliki Askrida baik secara langsung maupun tidak langsung</b></td>
+</tr>
+
+         <!--
+<tr>
+                 <td><b>1</b></td>
+		 <td><b>Perjalanan Dinas ke Kantor Operasional untuk melakukan sosialisasi yang memiliki potensi besar</td>
+		 <td><b>12</td>
+		 <td></td>
+                 <td><b>171.600.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>1</td>
+                 <td><b>Perjalanan Dinas ke Kantor Operasional untuk melakukan sosialisasi yang memiliki potensi besar</td>
+		 <td>Perjalanan Dinas ke Kantor Operasional untuk melakukan sosialisasi yang memiliki potensi besar</td>
+		 <td>12 unit</td>
+		 <td>14.300.000</td>
+                 <td>171.600.000</td>
+                 <td>B.U. Perjaldin.DN - Lumpsum-822110000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+         <!--
+<tr>
+                 <td><b>2</b></td>
+		 <td><b>Kebutuhan Pelatihan Produk Knowledge : Produk Asuransi Non AKK untuk Kantor Operasional</td>
+		 <td><b>60</td>
+		 <td></td>
+                 <td><b>900.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>2</td>
+                 <td><b>Kebutuhan Pelatihan Produk Knowledge : Produk Asuransi Non AKK untuk Kantor Operasional</td>
+		 <td>Perjalanan Dinas Peserta Kantor Operasional  2 Batch (60 Peserta) Kepala Cabang / Kepala Seksi</td>
+		 <td>60 unit</td>
+		 <td>15.000.000</td>
+                 <td>900.000.000</td>
+                 <td>B.U. Perjaldin.DN - Lumpsum-822110000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+         <!--
+<tr>
+                 <td><b>3</b></td>
+		 <td><b>Kebutuhan Pelatihan Produk Knowledge : Produk Asuransi Non AKK untuk Kantor Operasional</td>
+		 <td><b>4</td>
+		 <td></td>
+                 <td><b>100.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>3</td>
+                 <td><b>Kebutuhan Pelatihan Produk Knowledge : Produk Asuransi Non AKK untuk Kantor Operasional</td>
+		 <td>Biaya Trainer 2 Batch</td>
+		 <td>4 kali</td>
+		 <td>25.000.000</td>
+                 <td>100.000.000</td>
+                 <td>BEBAN USAHA UMUM PEND.DAN LAT. -INHOUSE TRAINING (INGGRIYA)-823400000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+         <!--
+<tr>
+                 <td><b>4</b></td>
+		 <td><b>Kebutuhan Pelatihan Produk Knowledge : Produk Asuransi Non AKK untuk Kantor Operasional</td>
+		 <td><b>60</td>
+		 <td></td>
+                 <td><b>144.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>4</td>
+                 <td><b>Kebutuhan Pelatihan Produk Knowledge : Produk Asuransi Non AKK untuk Kantor Operasional</td>
+		 <td>Biaya Sewa Meeting Room</td>
+		 <td>60 pegawai</td>
+		 <td>2.400.000</td>
+                 <td>144.000.000</td>
+                 <td>BEBAN USAHA UMUM PEND.DAN LAT. -INHOUSE TRAINING (INGGRIYA)-823400000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+         <!--
+<tr>
+                 <td><b>5</b></td>
+		 <td><b>Kebutuhan Pelatihan Produk Knowledge : Produk Asuransi Non AKK untuk Kantor Operasional</td>
+		 <td><b>2</td>
+		 <td></td>
+                 <td><b>5.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>5</td>
+                 <td><b>Kebutuhan Pelatihan Produk Knowledge : Produk Asuransi Non AKK untuk Kantor Operasional</td>
+		 <td>Biaya lain - lain (Spanduk, Materi, Dll)</td>
+		 <td>2 kali</td>
+		 <td>2.500.000</td>
+                 <td>5.000.000</td>
+                 <td>BEBAN USAHA UMUM PEND.DAN LAT. -INHOUSE TRAINING (INGGRIYA)-823400000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+   <tr>
+    <td colspan="9"><b>Meningkatkan produksi dari sumber bisnis Pemerintah Daerah baik anggaran pengadaan langsung ataupun melalui tender dan membentuk tim supporting kebutuhan Kantor Operasional</b></td>
+</tr>
+
+         <!--
+<tr>
+                 <td><b>1</b></td>
+		 <td><b>Pelatihan Tenaga Pemasar Kantor Operasional untuk Tender Pengadaan Barang dan Jasa versi terbaru</td>
+		 <td><b>60</td>
+		 <td></td>
+                 <td><b>318.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>1</td>
+                 <td><b>Pelatihan Tenaga Pemasar Kantor Operasional untuk Tender Pengadaan Barang dan Jasa versi terbaru</td>
+		 <td>Perjlanan Dinas Peserta Kantor Operasional 2 Batch (60) Peserta Kepala Seksi</td>
+		 <td>60 pegawai</td>
+		 <td>5.300.000</td>
+                 <td>318.000.000</td>
+                 <td>BEBAN USAHA UMUM PEND.DAN LAT. -INHOUSE TRAINING (INGGRIYA)-823400000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+         <!--
+<tr>
+                 <td><b>2</b></td>
+		 <td><b>Pelatihan Tenaga Pemasar Kantor Operasional untuk Tender Pengadaan Barang dan Jasa versi terbaru</td>
+		 <td><b>4</td>
+		 <td></td>
+                 <td><b>100.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>2</td>
+                 <td><b>Pelatihan Tenaga Pemasar Kantor Operasional untuk Tender Pengadaan Barang dan Jasa versi terbaru</td>
+		 <td>Biaya Trainer 2 Batch</td>
+		 <td>4 kali</td>
+		 <td>25.000.000</td>
+                 <td>100.000.000</td>
+                 <td>BEBAN USAHA UMUM PEND.DAN LAT. -INHOUSE TRAINING (INGGRIYA)-823400000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+         <!--
+<tr>
+                 <td><b>3</b></td>
+		 <td><b>Pelatihan Tenaga Pemasar Kantor Operasional untuk Tender Pengadaan Barang dan Jasa versi terbaru</td>
+		 <td><b>60</td>
+		 <td></td>
+                 <td><b>144.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>3</td>
+                 <td><b>Pelatihan Tenaga Pemasar Kantor Operasional untuk Tender Pengadaan Barang dan Jasa versi terbaru</td>
+		 <td>Biaya Sewa Meeting Room</td>
+		 <td>60 pegawai</td>
+		 <td>2.400.000</td>
+                 <td>144.000.000</td>
+                 <td>BEBAN USAHA UMUM PEND.DAN LAT. -INHOUSE TRAINING (INGGRIYA)-823400000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+         <!--
+<tr>
+                 <td><b>4</b></td>
+		 <td><b>Pelatihan Tenaga Pemasar Kantor Operasional untuk Tender Pengadaan Barang dan Jasa versi terbaru</td>
+		 <td><b>2</td>
+		 <td></td>
+                 <td><b>5.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>4</td>
+                 <td><b>Pelatihan Tenaga Pemasar Kantor Operasional untuk Tender Pengadaan Barang dan Jasa versi terbaru</td>
+		 <td>Biaya lain - lain (Spanduk, Materi, dll)</td>
+		 <td>2 unit</td>
+		 <td>2.500.000</td>
+                 <td>5.000.000</td>
+                 <td>BEBAN USAHA UMUM PEND.DAN LAT. -INHOUSE TRAINING (INGGRIYA)-823400000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+         <!--
+<tr>
+                 <td><b>5</b></td>
+		 <td><b>Pengembangan Jaringan Pemasaran khusus sumber bisnis pemda</td>
+		 <td><b>1</td>
+		 <td></td>
+                 <td><b>2.378.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>5</td>
+                 <td><b>Pengembangan Jaringan Pemasaran khusus sumber bisnis pemda</td>
+		 <td>Pengembangan Jaringan Pemasaran khusus sumber bisnis pemda</td>
+		 <td>1 unit</td>
+		 <td>2.378.000.000</td>
+                 <td>2.378.000.000</td>
+                 <td>BEBAN USAHA -BEBAN SPONSOR-811300000000</td>
+                 <td>Beban Pemasaran</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+   <tr>
+    <td colspan="9"><b>Melakukan program promosi atas produk asuransi Property dan Kendaraan Bermotor</b></td>
+</tr>
+
+         <!--
+<tr>
+                 <td><b>1</b></td>
+		 <td><b>Jasa Pembuatan dan Pemasangan media promosi dan biaya sosialisasi dalam bentuk digital
+1. Jasa Pembuatan Media Promosi
+2. Pemasangan Iklan dan Promosi
+3. Souvenir Pemasaran (tumbler, payung, powerbank dan plakat)</td>
+		 <td><b>1</td>
+		 <td></td>
+                 <td><b>150.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>1</td>
+                 <td><b>Jasa Pembuatan dan Pemasangan media promosi dan biaya sosialisasi dalam bentuk digital
+1. Jasa Pembuatan Media Promosi
+2. Pemasangan Iklan dan Promosi
+3. Souvenir Pemasaran (tumbler, payung, powerbank dan plakat)</td>
+		 <td>Jasa Pembuatan dan Pemasangan media promosi dan biaya sosialisasi dalam bentuk digital
+1. Jasa Pembuatan Media Promosi
+2. Pemasangan Iklan dan Promosi
+3. Souvenir Pemasaran (tumbler, payung, powerbank dan plakat)</td>
+		 <td>1 kali</td>
+		 <td>150.000.000</td>
+                 <td>150.000.000</td>
+                 <td>BEBAN USAHA -BEBAN SOUVENIR-811400000000</td>
+                 <td>Beban Pemasaran</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+         <!--
+<tr>
+                 <td><b>2</b></td>
+		 <td><b>Melakukan program promosi atas produk asuransi property dan kendaraan bermotor, kabakaran (Bulan Iklusi Keuangan/BIK)</td>
+		 <td><b>1</td>
+		 <td></td>
+                 <td><b>100.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>2</td>
+                 <td><b>Melakukan program promosi atas produk asuransi property dan kendaraan bermotor, kabakaran (Bulan Iklusi Keuangan/BIK)</td>
+		 <td>Melakukan program promosi atas produk asuransi property dan kendaraan bermotor, kabakaran (Bulan Iklusi Keuangan/BIK)</td>
+		 <td>1 kali</td>
+		 <td>100.000.000</td>
+                 <td>100.000.000</td>
+                 <td>BEBAN USAHA -BEBAN SPONSOR-811300000000</td>
+                 <td>Beban Pemasaran</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+   <tr>
+    <td colspan="9"><b>Pengembangan program sistem Host to Host untuk produk AKK maupun Non AKK</b></td>
+</tr>
+
+         <!--
+<tr>
+                 <td><b>1</b></td>
+		 <td><b>Perjalanan Dinas dengan tujuan sosialisasi (pengembangan sistem Host to Host dan pembayaran premi secara sistem host to host untuk COB Asuransi Kredit Konsumtif dan selain Asuransi Kredit Konsumtif pada mitra bisnis korporasi yang telah menerapkan sistem H2H)</td>
+		 <td><b>8</td>
+		 <td></td>
+                 <td><b>119.200.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>1</td>
+                 <td><b>Perjalanan Dinas dengan tujuan sosialisasi (pengembangan sistem Host to Host dan pembayaran premi secara sistem host to host untuk COB Asuransi Kredit Konsumtif dan selain Asuransi Kredit Konsumtif pada mitra bisnis korporasi yang telah menerapkan sistem H2H)</td>
+		 <td>Perjalanan Dinas dengan tujuan sosialisasi (pengembangan sistem Host to Host dan pembayaran premi secara sistem host to host untuk COB Asuransi Kredit Konsumtif dan selain Asuransi Kredit Konsumtif pada mitra bisnis korporasi yang telah menerapkan sistem H2H)</td>
+		 <td>8 unit</td>
+		 <td>14.900.000</td>
+                 <td>119.200.000</td>
+                 <td>B.U. Perjaldin.DN - Lumpsum-822110000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+         <!--
+<tr>
+                 <td><b>2</b></td>
+		 <td><b>Perjalanan dinas dengan tujuan sosialisasi (Pembukaan mitra bisnis baru sistem host to host dan pembayaran premi secara sistem host to host untuk COB Asuransi Kredit Konsumtif dan selain Asuransi Kredit Konsumtif)</td>
+		 <td><b>8</td>
+		 <td></td>
+                 <td><b>119.200.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>2</td>
+                 <td><b>Perjalanan dinas dengan tujuan sosialisasi (Pembukaan mitra bisnis baru sistem host to host dan pembayaran premi secara sistem host to host untuk COB Asuransi Kredit Konsumtif dan selain Asuransi Kredit Konsumtif)</td>
+		 <td>Perjalanan dinas dengan tujuan sosialisasi (Pembukaan mitra bisnis baru sistem host to host dan pembayaran premi secara sistem host to host untuk COB Asuransi Kredit Konsumtif dan selain Asuransi Kredit Konsumtif)</td>
+		 <td>8 unit</td>
+		 <td>14.900.000</td>
+                 <td>119.200.000</td>
+                 <td>B.U. Perjaldin.DN - Lumpsum-822110000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+         <!--
+<tr>
+                 <td><b>3</b></td>
+		 <td><b>Perjalanan Dinas dengan tujuan evaluasi Program Host to Host yang telah berjalan bagi mitra bisnis yang telah bekerjasama dalam sistem</td>
+		 <td><b>10</td>
+		 <td></td>
+                 <td><b>149.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>3</td>
+                 <td><b>Perjalanan Dinas dengan tujuan evaluasi Program Host to Host yang telah berjalan bagi mitra bisnis yang telah bekerjasama dalam sistem</td>
+		 <td>Perjalanan Dinas dengan tujuan evaluasi Program Host to Host yang telah berjalan bagi mitra bisnis yang telah bekerjasama dalam sistem</td>
+		 <td>10 unit</td>
+		 <td>14.900.000</td>
+                 <td>149.000.000</td>
+                 <td>B.U. Perjaldin.DN - Lumpsum-822110000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+   <tr>
+    <td colspan="9"><b>Penambahan mitra bisnis korporasi yang menerapkan sistem Host to Host dengan ASKRIDA</b></td>
+</tr>
+
+         <!--
+<tr>
+                 <td><b>1</b></td>
+		 <td><b>Review dan Kajian Addendum serta pengembangan sistem Host to Host </td>
+		 <td><b>20</td>
+		 <td></td>
+                 <td><b>20.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>1</td>
+                 <td><b>Review dan Kajian Addendum serta pengembangan sistem Host to Host </td>
+		 <td>Review dan Kajian Addendum serta pengembangan sistem Host to Host </td>
+		 <td>20 kali</td>
+		 <td>1.000.000</td>
+                 <td>20.000.000</td>
+                 <td>BEBAN USAHA UMUM LAIN-LAIN -BEBAN RAPAT KERJA-829100000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 
+
+   <tr>
+    <td colspan="9"><b>Melakukan monitoring realisasi anggaran biaya pemasaran melalui sistem agar efektif dan efisien dalam penggunaan Biaya Pemasaran</b></td>
+</tr>
+
+         <!--
+<tr>
+                 <td><b>1</b></td>
+		 <td><b>Biaya Rapat Kerja pertemuan untuk monitoring dan anggaran biaya pemasaran</td>
+		 <td><b>12</td>
+		 <td></td>
+                 <td><b>12.000.000</td></b>
+                 <td></td>
+                 <td></td> !-->
+                  
+                 
+                 
+           
+
+</tr>
+
+<tr>
+                 <td>1</td>
+                 <td><b>Biaya Rapat Kerja pertemuan untuk monitoring dan anggaran biaya pemasaran</td>
+		 <td>Biaya Rapat Kerja pertemuan untuk monitoring dan anggaran biaya pemasaran</td>
+		 <td>12 kali</td>
+		 <td>1.000.000</td>
+                 <td>12.000.000</td>
+                 <td>BEBAN USAHA UMUM LAIN-LAIN -BEBAN RAPAT KERJA-829100000000</td>
+                 <td>Beban Umum</td>
+                  
+                 
+                 
+</tr>
+
+                                 
+<script type="text/javascript">
+
+//
+//function validasi_input() {
+//    var x1 = document.forms["form3"]["rencana_kerja"].value;
+//
+//    
+//    if (x1 == null || x1 == "") {
+//        alert("Program Kerja Masih Kosong");
+//        return false;
+//    }
+//    
+//}
+//------------------------------?>
+
+</script>
+                  
+
+
+ 

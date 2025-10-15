@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Arrays</h1>
+
+   <input type="checkbox" id="tes" name="groupFoo" value="foo" > <br />
+   <input type="checkbox" id="tes" name="groupFoo" value="bar"> <br />
+   <input type="checkbox" id="tes" name="groupFoo" value="baz"> <br />
+
+<p id="demo"></p>
+
+<script>
+var array = ['12','11']
+let tombol=document.getElementById(tes);
+var checkboxes = document.querySelectorAll('input[name="groupFoo"]:checked')
+
+for (var i = 0; i < checkboxes.length; i++) {
+  array.push(checkboxes[i].value)
+  alert(array)
+}
+  
+</script>
+
+</body>
+</html>
+
